@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rivaaz The Jeweller | Timeless Elegance</title>
+    <meta name="description" content="Discover timeless jewellery and elegant collections at Rivaaz The Jeweller.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        A WORLD OF ELEGANCE & TIMELESS BEAUTY
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+        <a href="#" class="logo">RIVAAZ<span>.</span>
+            <small>THE JEWELLER</small>
+        </a>
+
+        <nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="mainNav">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#featured">Jewellery</a>
+                <a href="#about">Our Story</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#contact" class="nav-button">Book Appointment</a>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">THE ART OF FINE JEWELLERY</p>
+
+                <h1>
+                    Elegance That<br>
+                    <span>Lasts Forever.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover jewellery that celebrates your individuality,
+                    captures your moments and tells your story.
+                </p>
+
+                <a href="#collections" class="primary-button">
+                    Explore Collections →
+                </a>
+            </div>
+
+            <div class="hero-image"></div>
+        </section>
+
+        <!-- Brand Introduction -->
+        <section class="intro">
+            <p class="eyebrow">THE RIVAAZ EXPERIENCE</p>
+            <h2>Beauty in Every Detail.</h2>
+            <p>
+                A beautiful expression of craftsmanship, elegance and
+                timeless style. Explore jewellery designed to make
+                every moment memorable.
+            </p>
+        </section>
+
+        <!-- Collections -->
+        <section class="collections section" id="collections">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE OUR WORLD</p>
+                    <h2>Our Collections</h2>
+                </div>
+                <p>Find a piece that feels uniquely yours.</p>
+            </div>
+
+            <div class="collection-grid">
+
+                <a href="#featured" class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=800"
+                        alt="Gold jewellery collection">
+                    <div class="collection-info">
+                        <h3>Gold Jewellery</h3>
+                        <span>Discover Collection →</span>
+                    </div>
+                </a>
+
+                <a href="#featured" class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800"
+                        alt="Diamond ring collection">
+                    <div class="collection-info">
+                        <h3>Diamond Jewellery</h3>
+                        <span>Discover Collection →</span>
+                    </div>
+                </a>
+
+                <a href="#featured" class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800"
+                        alt="Elegant jewellery collection">
+                    <div class="collection-info">
+                        <h3>Bridal Jewellery</h3>
+                        <span>Discover Collection →</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Featured Jewellery -->
+        <section class="featured section" id="featured">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">HANDPICKED FOR YOU</p>
+                    <h2>Featured Jewellery</h2>
+                </div>
+                <p>Timeless pieces. Beautiful memories.</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterProducts('all', this)">All Jewellery</button>
+                <button class="filter-btn" onclick="filterProducts('gold', this)">Gold</button>
+                <button class="filter-btn" onclick="filterProducts('diamond', this)">Diamond</button>
+                <button class="filter-btn" onclick="filterProducts('bridal', this)">Bridal</button>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <article class="product-card" data-category="gold"></article>
+                    <article class="product-card" data-category="diamond"></article>
+                    <article class="product-card" data-category="gold"></article>
+                    <article class="product-card" data-category="bridal"></article>
+                    <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=700"
+                        alt="Elegant necklace">
+                    <h3>Classic Necklace</h3>
+                    <p>Gold Collection</p>
+                    <span class="demo-label">Demo product</span>
+                    <button onclick="enquire('Classic Necklace')">
+                        Enquire Now →
+                        <button onclick="enquire('Classic Necklace')">
+                            Enquire Now →
+                        </button>
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700" alt="Elegant ring">
+                    <h3>Signature Ring</h3>
+                    <p>Diamond Collection</p>
+                    <span class="demo-label">Demo product</span>
+                    <button onclick="enquire('Signature Ring')">
+                        Enquire Now →
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700" alt="Gold earrings">
+                    <h3>Elegant Earrings</h3>
+                    <p>Gold Collection</p>
+                    <span class="demo-label">Demo product</span>
+                    <button onclick="enquire('Elegant Earrings')">
+                        Enquire Now →
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700"
+                        alt="Traditional jewellery">
+                    <h3>Bridal Elegance</h3>
+                    <p>Bridal Collection</p>
+                    <span class="demo-label">Demo product</span>
+                    <button onclick="enquire('Bridal Elegance')">
+                        Enquire Now →
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Brand Story -->
+        <section class="story section" id="about">
+            <div class="story-image"></div>
+
+            <div class="story-content">
+                <p class="eyebrow">MORE THAN JUST JEWELLERY</p>
+                <h2>Every Piece Has a Story.</h2>
+                <p>
+                    Jewellery is more than an accessory. It is a
+                    reflection of personality, a celebration of
+                    relationships and a memory to treasure forever.
+                </p>
+                <a href="#contact" class="primary-button">
+                    Discover Rivaaz →
+                </a>
+            </div>
+        </section>
+
+        <!-- Appointment -->
+        <section class="contact section" id="contact">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Find Your Perfect Piece.</h2>
+            <p>
+                Interested in exploring our jewellery collections?
+                Get in touch to enquire or request an appointment.
+            </p>
+
+            <form id="appointmentForm">
+                <input type="text" id="customerName" placeholder="Your Name" required>
+
+                <input type="tel" id="customerPhone" placeholder="Your Phone Number" required>
+
+                <select id="interest" required>
+                    <option value="">Select Jewellery Interest</option>
+                    <option>Gold Jewellery</option>
+                    <option>Diamond Jewellery</option>
+                    <option>Bridal Jewellery</option>
+                    <option>Other Enquiry</option>
+                </select>
+
+                <button type="submit" class="primary-button">
+                    Send Appointment Enquiry →
+                </button>
+            </form>
+            <p class="form-note">
+                Demo enquiry form. No appointment is submitted yet.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">RIVAAZ<span>.</span>
+            <small>THE JEWELLER</small>
+        </a>
+
+        <p>Timeless elegance. Beautifully yours.</p>
+        <p class="copyright">
+            © 2026 Rivaaz The Jeweller. Website concept demo.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
